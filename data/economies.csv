@@ -1,0 +1,201 @@
+country_code,country_code_2,economy_name,region_code,region_name,income_level_code,income_level_name,first_year,last_year,observation_count
+ABW,AW,Aruba,LCN,Latin America & Caribbean,HIC,High income,1986,2023,38
+AFG,AF,Afghanistan,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LIC,Low income,1979,2020,24
+AGO,AO,Angola,SSF,Sub-Saharan Africa,LMC,Lower middle income,1985,2025,41
+ALB,AL,Albania,ECS,Europe & Central Asia,UMC,Upper middle income,1980,2025,46
+AND,AD,Andorra,ECS,Europe & Central Asia,HIC,High income,2019,2025,7
+ARE,AE,United Arab Emirates,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,2023,2025,3
+ARG,AR,Argentina,LCN,Latin America & Caribbean,UMC,Upper middle income,1976,2025,50
+ARM,AM,Armenia,ECS,Europe & Central Asia,UMC,Upper middle income,1993,2025,33
+ATG,AG,Antigua and Barbuda,LCN,Latin America & Caribbean,HIC,High income,1977,2025,49
+AUS,AU,Australia,EAS,East Asia & Pacific,HIC,High income,1989,2025,37
+AUT,AT,Austria,ECS,Europe & Central Asia,HIC,High income,2005,2025,21
+AZE,AZ,Azerbaijan,ECS,Europe & Central Asia,UMC,Upper middle income,1995,2025,31
+BDI,BI,Burundi,SSF,Sub-Saharan Africa,LIC,Low income,1985,2025,41
+BEL,BE,Belgium,ECS,Europe & Central Asia,HIC,High income,2002,2025,24
+BEN,BJ,Benin,SSF,Sub-Saharan Africa,LMC,Lower middle income,1974,2023,50
+BFA,BF,Burkina Faso,SSF,Sub-Saharan Africa,LIC,Low income,2005,2024,20
+BGD,BD,Bangladesh,SAS,South Asia,LMC,Lower middle income,1976,2025,50
+BGR,BG,Bulgaria,ECS,Europe & Central Asia,HIC,High income,1980,2025,46
+BHR,BH,Bahrain,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,1975,2025,51
+BHS,BS,"Bahamas, The",LCN,Latin America & Caribbean,HIC,High income,1976,2024,49
+BIH,BA,Bosnia and Herzegovina,ECS,Europe & Central Asia,UMC,Upper middle income,1998,2025,28
+BLR,BY,Belarus,ECS,Europe & Central Asia,UMC,Upper middle income,1993,2025,33
+BLZ,BZ,Belize,LCN,Latin America & Caribbean,UMC,Upper middle income,1984,2025,42
+BMU,BM,Bermuda,NAC,North America,HIC,High income,2006,2025,20
+BOL,BO,Bolivia,LCN,Latin America & Caribbean,LMC,Lower middle income,1976,2025,50
+BRA,BR,Brazil,LCN,Latin America & Caribbean,UMC,Upper middle income,1975,2025,51
+BRB,BB,Barbados,LCN,Latin America & Caribbean,HIC,High income,1967,2017,51
+BRN,BN,Brunei Darussalam,EAS,East Asia & Pacific,HIC,High income,2001,2025,25
+BTN,BT,Bhutan,SAS,South Asia,LMC,Lower middle income,2006,2024,19
+BWA,BW,Botswana,SSF,Sub-Saharan Africa,UMC,Upper middle income,1975,2025,51
+CAF,CF,Central African Republic,SSF,Sub-Saharan Africa,LIC,Low income,1977,1994,18
+CAN,CA,Canada,NAC,North America,HIC,High income,1960,2025,66
+CHE,CH,Switzerland,ECS,Europe & Central Asia,HIC,High income,1977,2025,49
+CHL,CL,Chile,LCN,Latin America & Caribbean,HIC,High income,1975,2025,51
+CHN,CN,China,EAS,East Asia & Pacific,UMC,Upper middle income,1982,2025,44
+CIV,CI,Cote d'Ivoire,SSF,Sub-Saharan Africa,LMC,Lower middle income,2005,2024,20
+CMR,CM,Cameroon,SSF,Sub-Saharan Africa,LMC,Lower middle income,1977,2024,48
+COD,CD,"Congo, Dem. Rep.",SSF,Sub-Saharan Africa,LIC,Low income,2005,2025,21
+COG,CG,"Congo, Rep.",SSF,Sub-Saharan Africa,LMC,Lower middle income,1978,2021,42
+COL,CO,Colombia,LCN,Latin America & Caribbean,UMC,Upper middle income,1968,2025,58
+COM,KM,Comoros,SSF,Sub-Saharan Africa,LMC,Lower middle income,1980,2023,36
+CPV,CV,Cabo Verde,SSF,Sub-Saharan Africa,UMC,Upper middle income,1977,2025,49
+CRI,CR,Costa Rica,LCN,Latin America & Caribbean,HIC,High income,1977,2025,49
+CUW,CW,Curacao,LCN,Latin America & Caribbean,HIC,High income,2011,2023,13
+CYM,KY,Cayman Islands,LCN,Latin America & Caribbean,HIC,High income,2016,2024,9
+CYP,CY,Cyprus,ECS,Europe & Central Asia,HIC,High income,1976,2025,50
+CZE,CZ,Czechia,ECS,Europe & Central Asia,HIC,High income,1993,2025,33
+DEU,DE,Germany,ECS,Europe & Central Asia,HIC,High income,1971,2025,55
+DJI,DJ,Djibouti,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LMC,Lower middle income,1991,2024,34
+DMA,DM,Dominica,LCN,Latin America & Caribbean,UMC,Upper middle income,1976,2025,50
+DNK,DK,Denmark,ECS,Europe & Central Asia,HIC,High income,1975,2025,51
+DOM,DO,Dominican Republic,LCN,Latin America & Caribbean,UMC,Upper middle income,1968,2025,58
+DZA,DZ,Algeria,MEA,"Middle East, North Africa, Afghanistan & Pakistan",UMC,Upper middle income,1977,2025,36
+ECU,EC,Ecuador,LCN,Latin America & Caribbean,UMC,Upper middle income,1976,2025,50
+EGY,EG,"Egypt, Arab Rep.",MEA,"Middle East, North Africa, Afghanistan & Pakistan",LMC,Lower middle income,1977,2025,49
+ERI,ER,Eritrea,SSF,Sub-Saharan Africa,LIC,Low income,1992,2000,9
+ESP,ES,Spain,ECS,Europe & Central Asia,HIC,High income,1975,2025,51
+EST,EE,Estonia,ECS,Europe & Central Asia,HIC,High income,1992,2025,34
+ETH,ET,Ethiopia,SSF,Sub-Saharan Africa,LIC,Low income,1977,2024,48
+FIN,FI,Finland,ECS,Europe & Central Asia,HIC,High income,1975,2025,51
+FJI,FJ,Fiji,EAS,East Asia & Pacific,UMC,Upper middle income,1979,2024,46
+FRA,FR,France,ECS,Europe & Central Asia,HIC,High income,1975,2025,51
+FRO,FO,Faroe Islands,ECS,Europe & Central Asia,HIC,High income,1998,2011,14
+FSM,FM,"Micronesia, Fed. Sts.",EAS,East Asia & Pacific,UMC,Upper middle income,2009,2014,6
+GAB,GA,Gabon,SSF,Sub-Saharan Africa,UMC,Upper middle income,1978,2015,37
+GBR,GB,United Kingdom,ECS,Europe & Central Asia,HIC,High income,1970,2025,56
+GEO,GE,Georgia,ECS,Europe & Central Asia,UMC,Upper middle income,1997,2025,29
+GHA,GH,Ghana,SSF,Sub-Saharan Africa,LMC,Lower middle income,1975,2025,51
+GIN,GN,Guinea,SSF,Sub-Saharan Africa,LMC,Lower middle income,1986,2024,39
+GMB,GM,"Gambia, The",SSF,Sub-Saharan Africa,LIC,Low income,1978,2025,43
+GNB,GW,Guinea-Bissau,SSF,Sub-Saharan Africa,LIC,Low income,1982,2024,40
+GNQ,GQ,Equatorial Guinea,SSF,Sub-Saharan Africa,UMC,Upper middle income,1987,1996,10
+GRC,GR,Greece,ECS,Europe & Central Asia,HIC,High income,1976,2025,49
+GRD,GD,Grenada,LCN,Latin America & Caribbean,UMC,Upper middle income,1977,2025,49
+GTM,GT,Guatemala,LCN,Latin America & Caribbean,UMC,Upper middle income,1977,2025,49
+GUY,GY,Guyana,LCN,Latin America & Caribbean,HIC,High income,1977,2023,41
+HKG,HK,"Hong Kong SAR, China",EAS,East Asia & Pacific,HIC,High income,1998,2025,28
+HND,HN,Honduras,LCN,Latin America & Caribbean,LMC,Lower middle income,1974,2025,52
+HRV,HR,Croatia,ECS,Europe & Central Asia,HIC,High income,1993,2025,33
+HTI,HT,Haiti,LCN,Latin America & Caribbean,LMC,Lower middle income,1971,2024,54
+HUN,HU,Hungary,ECS,Europe & Central Asia,HIC,High income,1982,2025,44
+IDN,ID,Indonesia,EAS,East Asia & Pacific,UMC,Upper middle income,1981,2025,45
+IND,IN,India,SAS,South Asia,LMC,Lower middle income,1975,2025,51
+IRL,IE,Ireland,ECS,Europe & Central Asia,HIC,High income,2005,2025,21
+IRN,IR,"Iran, Islamic Rep.",MEA,"Middle East, North Africa, Afghanistan & Pakistan",UMC,Upper middle income,1976,2000,25
+IRQ,IQ,Iraq,MEA,"Middle East, North Africa, Afghanistan & Pakistan",UMC,Upper middle income,2005,2025,21
+ISL,IS,Iceland,ECS,Europe & Central Asia,HIC,High income,1976,2025,50
+ISR,IL,Israel,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,1960,2025,63
+ITA,IT,Italy,ECS,Europe & Central Asia,HIC,High income,1970,2025,56
+JAM,JM,Jamaica,LCN,Latin America & Caribbean,UMC,Upper middle income,1976,2025,50
+JOR,JO,Jordan,MEA,"Middle East, North Africa, Afghanistan & Pakistan",UMC,Upper middle income,1972,2024,53
+JPN,JP,Japan,EAS,East Asia & Pacific,HIC,High income,1996,2025,30
+KAZ,KZ,Kazakhstan,ECS,Europe & Central Asia,UMC,Upper middle income,1995,2025,31
+KEN,KE,Kenya,SSF,Sub-Saharan Africa,LMC,Lower middle income,1975,2025,51
+KGZ,KG,Kyrgyz Republic,ECS,Europe & Central Asia,LMC,Lower middle income,1993,2024,32
+KHM,KH,Cambodia,EAS,East Asia & Pacific,LMC,Lower middle income,1992,2025,34
+KIR,KI,Kiribati,EAS,East Asia & Pacific,LMC,Lower middle income,1979,2025,36
+KNA,KN,St. Kitts and Nevis,LCN,Latin America & Caribbean,HIC,High income,1980,2025,46
+KOR,KR,"Korea, Rep.",EAS,East Asia & Pacific,HIC,High income,1976,2025,50
+KWT,KW,Kuwait,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,1975,2025,49
+LAO,LA,Lao PDR,EAS,East Asia & Pacific,LMC,Lower middle income,1984,2025,42
+LBN,LB,Lebanon,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LMC,Lower middle income,2002,2023,22
+LBR,LR,Liberia,SSF,Sub-Saharan Africa,LIC,Low income,1979,2024,30
+LBY,LY,Libya,MEA,"Middle East, North Africa, Afghanistan & Pakistan",UMC,Upper middle income,1977,2023,47
+LCA,LC,St. Lucia,LCN,Latin America & Caribbean,UMC,Upper middle income,1976,2025,50
+LKA,LK,Sri Lanka,SAS,South Asia,UMC,Upper middle income,1975,2025,51
+LSO,LS,Lesotho,SSF,Sub-Saharan Africa,LMC,Lower middle income,1975,2025,50
+LTU,LT,Lithuania,ECS,Europe & Central Asia,HIC,High income,1993,2025,33
+LUX,LU,Luxembourg,ECS,Europe & Central Asia,HIC,High income,1999,2025,27
+LVA,LV,Latvia,ECS,Europe & Central Asia,HIC,High income,1992,2025,34
+MAC,MO,"Macao SAR, China",EAS,East Asia & Pacific,HIC,High income,2002,2025,24
+MAR,MA,Morocco,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LMC,Lower middle income,1975,2025,51
+MDA,MD,Moldova,ECS,Europe & Central Asia,UMC,Upper middle income,1994,2025,32
+MDG,MG,Madagascar,SSF,Sub-Saharan Africa,LIC,Low income,1974,2025,52
+MDV,MV,Maldives,SAS,South Asia,UMC,Upper middle income,1978,2025,48
+MEX,MX,Mexico,LCN,Latin America & Caribbean,UMC,Upper middle income,1979,2025,47
+MHL,MH,Marshall Islands,EAS,East Asia & Pacific,UMC,Upper middle income,2005,2024,20
+MKD,MK,North Macedonia,ECS,Europe & Central Asia,UMC,Upper middle income,1996,2025,30
+MLI,ML,Mali,SSF,Sub-Saharan Africa,LIC,Low income,1975,2024,50
+MLT,MT,Malta,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,1971,2024,54
+MMR,MM,Myanmar,EAS,East Asia & Pacific,LMC,Lower middle income,1976,2019,44
+MNE,ME,Montenegro,ECS,Europe & Central Asia,UMC,Upper middle income,2007,2025,19
+MNG,MN,Mongolia,EAS,East Asia & Pacific,UMC,Upper middle income,1981,2025,45
+MOZ,MZ,Mozambique,SSF,Sub-Saharan Africa,LIC,Low income,2005,2025,21
+MRT,MR,Mauritania,SSF,Sub-Saharan Africa,LMC,Lower middle income,1975,2024,37
+MUS,MU,Mauritius,SSF,Sub-Saharan Africa,UMC,Upper middle income,1976,2024,49
+MWI,MW,Malawi,SSF,Sub-Saharan Africa,LIC,Low income,1977,2025,49
+MYS,MY,Malaysia,EAS,East Asia & Pacific,UMC,Upper middle income,1974,2025,52
+NAM,NA,Namibia,SSF,Sub-Saharan Africa,LMC,Lower middle income,1990,2024,35
+NCL,NC,New Caledonia,EAS,East Asia & Pacific,HIC,High income,2002,2016,15
+NER,NE,Niger,SSF,Sub-Saharan Africa,LIC,Low income,1974,2024,51
+NGA,NG,Nigeria,SSF,Sub-Saharan Africa,LMC,Lower middle income,1977,2025,49
+NIC,NI,Nicaragua,LCN,Latin America & Caribbean,LMC,Lower middle income,1977,2024,48
+NLD,NL,Netherlands,ECS,Europe & Central Asia,HIC,High income,1967,2025,59
+NOR,NO,Norway,ECS,Europe & Central Asia,HIC,High income,1975,2025,51
+NPL,NP,Nepal,SAS,South Asia,LMC,Lower middle income,1976,2025,50
+NRU,NR,Naoero,EAS,East Asia & Pacific,HIC,High income,2008,2024,17
+NZL,NZ,New Zealand,EAS,East Asia & Pacific,HIC,High income,2000,2025,26
+OMN,OM,Oman,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,1974,2025,52
+PAK,PK,Pakistan,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LMC,Lower middle income,1976,2025,50
+PAN,PA,Panama,LCN,Latin America & Caribbean,HIC,High income,1977,2025,49
+PER,PE,Peru,LCN,Latin America & Caribbean,UMC,Upper middle income,1977,2025,49
+PHL,PH,Philippines,EAS,East Asia & Pacific,UMC,Upper middle income,1977,2025,49
+PLW,PW,Palau,EAS,East Asia & Pacific,HIC,High income,2005,2023,19
+PNG,PG,Papua New Guinea,EAS,East Asia & Pacific,LMC,Lower middle income,1976,2024,49
+POL,PL,Poland,ECS,Europe & Central Asia,HIC,High income,1976,2025,50
+PRT,PT,Portugal,ECS,Europe & Central Asia,HIC,High income,1975,2025,51
+PRY,PY,Paraguay,LCN,Latin America & Caribbean,UMC,Upper middle income,1975,2025,51
+PSE,PS,West Bank and Gaza,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LMC,Lower middle income,1995,2025,31
+PYF,PF,French Polynesia,EAS,East Asia & Pacific,HIC,High income,2002,2016,15
+QAT,QA,Qatar,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,2011,2025,15
+ROU,RO,Romania,ECS,Europe & Central Asia,HIC,High income,1971,2025,55
+RUS,RU,Russian Federation,ECS,Europe & Central Asia,HIC,High income,1994,2025,32
+RWA,RW,Rwanda,SSF,Sub-Saharan Africa,LIC,Low income,2010,2024,15
+SAU,SA,Saudi Arabia,MEA,"Middle East, North Africa, Afghanistan & Pakistan",HIC,High income,1971,2025,55
+SDN,SD,Sudan,SSF,Sub-Saharan Africa,LIC,Low income,1977,2025,49
+SEN,SN,Senegal,SSF,Sub-Saharan Africa,LMC,Lower middle income,1974,2023,50
+SGP,SG,Singapore,EAS,East Asia & Pacific,HIC,High income,1972,2025,54
+SLB,SB,Solomon Islands,EAS,East Asia & Pacific,LMC,Lower middle income,1975,2024,50
+SLE,SL,Sierra Leone,SSF,Sub-Saharan Africa,LIC,Low income,1977,2024,48
+SLV,SV,El Salvador,LCN,Latin America & Caribbean,UMC,Upper middle income,1976,2025,50
+SMR,SM,San Marino,ECS,Europe & Central Asia,HIC,High income,2017,2024,8
+SRB,RS,Serbia,ECS,Europe & Central Asia,UMC,Upper middle income,2007,2025,19
+SSD,SS,South Sudan,SSF,Sub-Saharan Africa,LIC,Low income,2014,2023,10
+STP,ST,Sao Tome and Principe,SSF,Sub-Saharan Africa,LMC,Lower middle income,1974,2025,46
+SUR,SR,Suriname,LCN,Latin America & Caribbean,UMC,Upper middle income,2005,2025,21
+SVK,SK,Slovak Republic,ECS,Europe & Central Asia,HIC,High income,1993,2025,33
+SVN,SI,Slovenia,ECS,Europe & Central Asia,HIC,High income,1992,2025,34
+SWE,SE,Sweden,ECS,Europe & Central Asia,HIC,High income,1970,2025,56
+SWZ,SZ,Eswatini,SSF,Sub-Saharan Africa,LMC,Lower middle income,1974,2025,52
+SXM,SX,Sint Maarten (Dutch part),LCN,Latin America & Caribbean,HIC,High income,2011,2023,13
+SYC,SC,Seychelles,SSF,Sub-Saharan Africa,HIC,High income,1976,2025,50
+SYR,SY,Syrian Arab Republic,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LIC,Low income,1977,2010,34
+TCA,TC,Turks and Caicos Islands,LCN,Latin America & Caribbean,HIC,High income,2014,2018,5
+TCD,TD,Chad,SSF,Sub-Saharan Africa,LIC,Low income,1977,1994,18
+TGO,TG,Togo,SSF,Sub-Saharan Africa,LMC,Lower middle income,1974,2020,47
+THA,TH,Thailand,EAS,East Asia & Pacific,UMC,Upper middle income,1975,2025,51
+TJK,TJ,Tajikistan,ECS,Europe & Central Asia,LMC,Lower middle income,2002,2025,24
+TLS,TL,Timor-Leste,EAS,East Asia & Pacific,LMC,Lower middle income,2006,2025,20
+TON,TO,Tonga,EAS,East Asia & Pacific,UMC,Upper middle income,1971,2025,49
+TTO,TT,Trinidad and Tobago,LCN,Latin America & Caribbean,HIC,High income,1975,2025,51
+TUN,TN,Tunisia,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LMC,Lower middle income,1976,2025,50
+TUR,TR,Turkiye,ECS,Europe & Central Asia,UMC,Upper middle income,1974,2025,52
+TUV,TV,Tuvalu,EAS,East Asia & Pacific,UMC,Upper middle income,2001,2023,23
+TZA,TZ,Tanzania,SSF,Sub-Saharan Africa,LMC,Lower middle income,1976,2024,49
+UGA,UG,Uganda,SSF,Sub-Saharan Africa,LIC,Low income,1980,2025,46
+UKR,UA,Ukraine,ECS,Europe & Central Asia,UMC,Upper middle income,1994,2025,32
+URY,UY,Uruguay,LCN,Latin America & Caribbean,HIC,High income,1978,2025,48
+USA,US,United States,NAC,North America,HIC,High income,1970,2025,56
+UZB,UZ,Uzbekistan,ECS,Europe & Central Asia,LMC,Lower middle income,2005,2025,21
+VCT,VC,St. Vincent and the Grenadines,LCN,Latin America & Caribbean,UMC,Upper middle income,1978,2025,48
+VEN,VE,"Venezuela, RB",LCN,Latin America & Caribbean,LMC,Lower middle income,1970,2025,56
+VNM,VN,Viet Nam,EAS,East Asia & Pacific,UMC,Upper middle income,1996,2025,30
+VUT,VU,Vanuatu,EAS,East Asia & Pacific,LMC,Lower middle income,1982,2022,41
+WSM,WS,Samoa,EAS,East Asia & Pacific,UMC,Upper middle income,1977,2025,45
+XKX,XK,Kosovo,ECS,Europe & Central Asia,UMC,Upper middle income,2004,2025,22
+YEM,YE,"Yemen, Rep.",MEA,"Middle East, North Africa, Afghanistan & Pakistan",LIC,Low income,2005,2016,12
+ZAF,ZA,South Africa,SSF,Sub-Saharan Africa,UMC,Upper middle income,1960,2025,66
+ZMB,ZM,Zambia,SSF,Sub-Saharan Africa,LMC,Lower middle income,1978,2025,43
+ZWE,ZW,Zimbabwe,SSF,Sub-Saharan Africa,LMC,Lower middle income,1977,2024,34

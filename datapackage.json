@@ -1,0 +1,316 @@
+{
+  "name": "current-account-balance",
+  "title": "Current account balance by economy",
+  "description": "Annual current account balances for 200 World Bank economies, 1960–2025, in current US dollars and as a percentage of GDP. 7,842 observations; aggregates excluded and source missing values preserved.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International, as stated on the World Bank indicator pages",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank WDI: current account balance (% of GDP), BN.CAB.XOKA.GD.ZS",
+      "path": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS"
+    },
+    {
+      "title": "World Bank WDI: current account balance (BoP, current US$), BN.CAB.XOKA.CD",
+      "path": "https://data.worldbank.org/indicator/BN.CAB.XOKA.CD"
+    },
+    {
+      "title": "World Bank economy catalogue",
+      "path": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "resources": [
+    {
+      "name": "annual",
+      "path": "data/annual.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "World Bank three-character economy identifier. Refers to an economy, not necessarily a sovereign country; joins economies.csv."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Observation year. A row is retained if either indicator is available; coverage differs between economies."
+          },
+          {
+            "name": "percent_gdp",
+            "type": "number",
+            "description": "World Bank BN.CAB.XOKA.GD.ZS, current account balance as a percentage of GDP. Positive surplus, negative deficit. Missing remains empty. Source precision retained, irrespective of API display-decimal hints."
+          },
+          {
+            "name": "current_usd",
+            "type": "number",
+            "description": "World Bank BN.CAB.XOKA.CD, current account balance in current US dollars, not inflation-adjusted. Positive surplus, negative deficit. Source precision retained."
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "economies",
+      "path": "data/economies.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "World Bank three-character economy identifier. Refers to an economy, not necessarily a sovereign country; joins economies.csv."
+          },
+          {
+            "name": "country_code_2",
+            "type": "string",
+            "description": "World Bank two-character economy identifier used to join indicator records to the catalogue."
+          },
+          {
+            "name": "economy_name",
+            "type": "string",
+            "description": "World Bank economy name, with surrounding whitespace removed."
+          },
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "World Bank region identifier as of the frozen catalogue. Aggregate region code NA is excluded."
+          },
+          {
+            "name": "region_name",
+            "type": "string",
+            "description": "World Bank region name, trimmed; classification as of snapshot, not historical."
+          },
+          {
+            "name": "income_level_code",
+            "type": "string",
+            "description": "World Bank income classification code as of snapshot."
+          },
+          {
+            "name": "income_level_name",
+            "type": "string",
+            "description": "World Bank income classification name as of snapshot, not the income category in every historical year."
+          },
+          {
+            "name": "first_year",
+            "type": "year",
+            "description": "First retained observation with at least one measure."
+          },
+          {
+            "name": "last_year",
+            "type": "year",
+            "description": "Last retained observation with at least one measure."
+          },
+          {
+            "name": "observation_count",
+            "type": "integer",
+            "description": "Retained economy-years; no filled or interpolated missing years."
+          }
+        ],
+        "primaryKey": [
+          "country_code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "selected-economies-percent-gdp",
+      "title": "Current account balance: four selected economies",
+      "description": "United States, China, Germany and Japan; percentage of GDP. Positive values are surpluses and negative values deficits. Coverage differs; these selected economies are not a world total.",
+      "resourceName": "annual",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 65,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Current account balance (% of GDP)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "percent_gdp",
+            "stroke": "#2563eb",
+            "tip": true,
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "USA"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": -3.8254126624569,
+                "label": "United States"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "fill": "#2563eb",
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": -10
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "percent_gdp",
+            "stroke": "#b45309",
+            "tip": true,
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "CHN"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 3.76972243689338,
+                "label": "China"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "fill": "#b45309",
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": 14
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "percent_gdp",
+            "stroke": "#15803d",
+            "tip": true,
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "DEU"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 4.44736378284623,
+                "label": "Germany"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "fill": "#15803d",
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": 0
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "percent_gdp",
+            "stroke": "#9333ea",
+            "tip": true,
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "JPN"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 4.86496093471918,
+                "label": "Japan"
+              }
+            ],
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "fill": "#9333ea",
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": -12
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-current-dollars",
+      "title": "US current account balance in nominal dollars",
+      "description": "United States, 1970–2025. Current US dollars, not inflation-adjusted; negative values denote deficits.",
+      "resourceName": "annual",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 85,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Current US dollars",
+          "tickFormat": "$.2s"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "current_usd",
+            "stroke": "#2563eb",
+            "tip": true,
+            "filter": [
+              {
+                "field": "country_code",
+                "eq": "USA"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
