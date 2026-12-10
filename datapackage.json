@@ -138,8 +138,8 @@
   "views": [
     {
       "name": "selected-economies-percent-gdp",
-      "title": "Current account balance: four selected economies",
-      "description": "United States, China, Germany and Japan; percentage of GDP. Positive values are surpluses and negative values deficits. Coverage differs; these selected economies are not a world total.",
+      "title": "Current account balances: US deficits, surpluses in China, Germany and Japan",
+      "description": "Percentage of GDP. Positive values are surpluses, negative values deficits.",
       "resourceName": "annual",
       "specType": "plot",
       "spec": {
@@ -279,7 +279,7 @@
     },
     {
       "name": "us-current-dollars",
-      "title": "US current account balance in nominal dollars",
+      "title": "The US current account deficit passed $1 trillion",
       "description": "United States, 1970–2025. Current US dollars, not inflation-adjusted; negative values denote deficits.",
       "resourceName": "annual",
       "specType": "plot",
@@ -293,7 +293,7 @@
         "y": {
           "grid": true,
           "label": "Current US dollars",
-          "tickFormat": "$.2s"
+          "tickFormat": "$~s"
         },
         "marks": [
           {
