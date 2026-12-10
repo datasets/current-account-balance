@@ -1,4 +1,4 @@
-Annual current account balances for 200 World Bank economies, in current US dollars and as a percentage of GDP. The dataset contains 7,842 economy-year observations spanning 1960–2025; coverage differs by economy. Regional and income-group aggregates are excluded.
+Annual current account balances for 200 World Bank economies, 1960–2025, in current US dollars and as a percentage of GDP. Coverage differs by economy. Regional and income-group aggregates are excluded.
 
 ## What stands out
 
@@ -8,6 +8,8 @@ In 2025, the US current account deficit was about $1.2 trillion, or 3.8% of GDP.
 
 - [Annual balances CSV](https://datahub.io/core/current-account-balance/_r/-/data/annual.csv): economy code, year, current account balance as a percentage of GDP and balance in current US dollars.
 - [Economy metadata CSV](https://datahub.io/core/current-account-balance/_r/-/data/economies.csv): names, World Bank region and income classifications, and each economy's observed coverage.
+
+The annual file contains 7,842 economy-year observations.
 
 The **current account is broader than the trade balance**. It covers transactions in goods and services, primary income such as investment and labour income, and secondary income such as transfers between residents and non-residents. Positive values denote a surplus from the resident economy's perspective; negative values denote a deficit.
 

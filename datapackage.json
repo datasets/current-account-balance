@@ -1,7 +1,7 @@
 {
   "name": "current-account-balance",
   "title": "Current account balance by economy",
-  "description": "Annual current account balances for 200 World Bank economies, 1960–2025, in current US dollars and as a percentage of GDP. 7,842 observations; aggregates excluded and source missing values preserved.",
+  "description": "Annual current account balances for 200 economies, 1960–2025, in US dollars and as a share of GDP, from the World Bank. In 2025 the US deficit was about $1.2 trillion and China's surplus about $740 billion.",
   "status": "structured",
   "licenses": [
     {
