@@ -2,7 +2,7 @@ Annual current account balances for 200 World Bank economies, 1960–2025, in cu
 
 ## What stands out
 
-In 2025, the US current account deficit was about $1.2 trillion, or 3.8% of GDP. China's surplus was about $740 billion, also about 3.8% of GDP. Each measures transactions with the rest of the world; these are not bilateral balances between the US and China.
+In 2025, the US current account deficit was about $1.2 trillion, or 3.8% of GDP. China's surplus was about $735 billion, also about 3.8% of GDP. Each measures transactions with the rest of the world; these are not bilateral balances between the US and China.
 
 ## Data and interpretation
 
