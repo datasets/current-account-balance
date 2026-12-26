@@ -147,7 +147,11 @@
         "marginLeft": 65,
         "x": {
           "tickFormat": "d",
-          "label": null
+          "label": null,
+          "domain": [
+            1970,
+            2032
+          ]
         },
         "y": {
           "grid": true,
@@ -180,9 +184,9 @@
             "y": "value",
             "text": "label",
             "fill": "#2563eb",
-            "textAnchor": "end",
-            "dx": -6,
-            "dy": -10
+            "textAnchor": "start",
+            "dx": 7,
+            "dy": 0
           },
           {
             "type": "line",
@@ -210,9 +214,9 @@
             "y": "value",
             "text": "label",
             "fill": "#b45309",
-            "textAnchor": "end",
-            "dx": -6,
-            "dy": 14
+            "textAnchor": "start",
+            "dx": 7,
+            "dy": 10
           },
           {
             "type": "line",
@@ -240,9 +244,9 @@
             "y": "value",
             "text": "label",
             "fill": "#15803d",
-            "textAnchor": "end",
-            "dx": -6,
-            "dy": 0
+            "textAnchor": "start",
+            "dx": 7,
+            "dy": 3
           },
           {
             "type": "line",
@@ -270,9 +274,9 @@
             "y": "value",
             "text": "label",
             "fill": "#9333ea",
-            "textAnchor": "end",
-            "dx": -6,
-            "dy": -12
+            "textAnchor": "start",
+            "dx": 7,
+            "dy": -7
           }
         ]
       }
