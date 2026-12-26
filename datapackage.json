@@ -138,7 +138,7 @@
   "views": [
     {
       "name": "selected-economies-percent-gdp",
-      "title": "In 2024 Germany ran a current account surplus of 6% of GDP and Japan 5%, while the US ran a deficit of 4%",
+      "title": "In 2025 Japan ran a current account surplus of 5% of GDP and Germany 4%, while the US ran a deficit of 4%",
       "description": "Percentage of GDP. Positive values are surpluses, negative values deficits.",
       "resourceName": "annual",
       "specType": "plot",
