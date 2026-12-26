@@ -144,12 +144,6 @@
       "spec": {
         "width": "container",
         "height": 380,
-        "padding": {
-          "left": 5,
-          "right": 85,
-          "top": 5,
-          "bottom": 5
-        },
         "transform": [
           {
             "filter": "indexof(['USA','CHN','DEU','JPN'], datum.country_code) >= 0"
@@ -256,7 +250,7 @@
                 "filter": "datum.yr == 2025"
               },
               {
-                "calculate": "datum.c + ' ' + format(datum.v, '.1f')",
+                "calculate": "(datum.c == 'United States' ? 'US' : datum.c) + ' ' + format(datum.v, '.1f')",
                 "as": "t"
               }
             ],
