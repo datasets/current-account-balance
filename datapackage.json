@@ -139,147 +139,185 @@
     {
       "name": "selected-economies-percent-gdp",
       "title": "In 2025 Japan ran a current account surplus of 5% of GDP and Germany 4%, while the US ran a deficit of 4%",
-      "description": "Percentage of GDP. Positive values are surpluses, negative values deficits.",
-      "resourceName": "annual",
-      "specType": "plot",
+      "description": "Percentage of GDP, 1970 to 2025 (Japan from 1996, China from 1982). Above zero is a surplus, below zero a deficit.",
+      "specType": "vega-lite",
       "spec": {
-        "height": 420,
-        "marginLeft": 65,
-        "x": {
-          "tickFormat": "d",
-          "label": null,
-          "domain": [
-            1970,
-            2032
-          ]
+        "width": "container",
+        "height": 380,
+        "padding": {
+          "left": 5,
+          "right": 85,
+          "top": 5,
+          "bottom": 5
         },
-        "y": {
-          "grid": true,
-          "label": "Current account balance (% of GDP)"
-        },
-        "marks": [
+        "transform": [
           {
-            "type": "line",
-            "x": "year",
-            "y": "percent_gdp",
-            "stroke": "#2563eb",
-            "tip": true,
-            "filter": [
-              {
-                "field": "country_code",
-                "eq": "USA"
-              }
-            ]
+            "filter": "indexof(['USA','CHN','DEU','JPN'], datum.country_code) >= 0"
           },
           {
-            "type": "text",
-            "staticData": [
+            "filter": "isValid(datum.percent_gdp) && datum.percent_gdp !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.percent_gdp)",
+            "as": "v"
+          },
+          {
+            "calculate": "{'USA':'United States','CHN':'China','DEU':'Germany','JPN':'Japan'}[datum.country_code]",
+            "as": "c"
+          },
+          {
+            "calculate": "{'USA':0,'CHN':0.75,'DEU':0.05,'JPN':-0.75}[datum.country_code]",
+            "as": "off"
+          },
+          {
+            "calculate": "datum.v - datum.off",
+            "as": "ly"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
               {
-                "year": 2025,
-                "value": -3.8254126624569,
-                "label": "United States"
+                "filter": "datum.yr >= 1970"
               }
             ],
-            "x": "year",
-            "y": "value",
-            "text": "label",
-            "fill": "#2563eb",
-            "textAnchor": "start",
-            "dx": 7,
-            "dy": 0
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1970,
+                    2025
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 6
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Current account balance (% of GDP)"
+                }
+              },
+              "color": {
+                "field": "c",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Japan",
+                    "Germany",
+                    "China",
+                    "United States"
+                  ],
+                  "range": [
+                    "#9333ea",
+                    "#111827",
+                    "#9ca3af",
+                    "#2563eb"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "c",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "% of GDP",
+                  "format": ".1f"
+                }
+              ]
+            }
           },
           {
-            "type": "line",
-            "x": "year",
-            "y": "percent_gdp",
-            "stroke": "#b45309",
-            "tip": true,
-            "filter": [
+            "transform": [
               {
-                "field": "country_code",
-                "eq": "CHN"
-              }
-            ]
-          },
-          {
-            "type": "text",
-            "staticData": [
+                "filter": "datum.yr == 2025"
+              },
               {
-                "year": 2025,
-                "value": 3.76972243689338,
-                "label": "China"
-              }
-            ],
-            "x": "year",
-            "y": "value",
-            "text": "label",
-            "fill": "#b45309",
-            "textAnchor": "start",
-            "dx": 7,
-            "dy": 16
-          },
-          {
-            "type": "line",
-            "x": "year",
-            "y": "percent_gdp",
-            "stroke": "#15803d",
-            "tip": true,
-            "filter": [
-              {
-                "field": "country_code",
-                "eq": "DEU"
-              }
-            ]
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 2025,
-                "value": 4.44736378284623,
-                "label": "Germany"
-              }
-            ],
-            "x": "year",
-            "y": "value",
-            "text": "label",
-            "fill": "#15803d",
-            "textAnchor": "start",
-            "dx": 7,
-            "dy": 2
-          },
-          {
-            "type": "line",
-            "x": "year",
-            "y": "percent_gdp",
-            "stroke": "#9333ea",
-            "tip": true,
-            "filter": [
-              {
-                "field": "country_code",
-                "eq": "JPN"
-              }
-            ]
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "year": 2025,
-                "value": 4.86496093471918,
-                "label": "Japan"
+                "calculate": "datum.c + ' ' + format(datum.v, '.1f')",
+                "as": "t"
               }
             ],
-            "x": "year",
-            "y": "value",
-            "text": "label",
-            "fill": "#9333ea",
-            "textAnchor": "start",
-            "dx": 7,
-            "dy": -14
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontWeight": "bold",
+              "fontSize": 11,
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1970,
+                    2025
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 6
+                }
+              },
+              "y": {
+                "field": "ly",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              },
+              "color": {
+                "field": "c",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Japan",
+                    "Germany",
+                    "China",
+                    "United States"
+                  ],
+                  "range": [
+                    "#9333ea",
+                    "#111827",
+                    "#9ca3af",
+                    "#2563eb"
+                  ]
+                }
+              }
+            }
           }
         ]
-      }
+      },
+      "resources": [
+        "annual"
+      ]
     },
     {
       "name": "us-current-dollars",
